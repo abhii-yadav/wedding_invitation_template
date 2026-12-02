@@ -17,6 +17,15 @@ npm run preview   # serve the production build
 npm run lint      # ESLint
 ```
 
+### Deploy free on GitHub Pages
+
+1. Push this project to a GitHub repo (branch `main`).
+2. In the repo go to **Settings > Pages > Build and deployment > Source** and choose **GitHub Actions**.
+3. Every push to `main` now builds and publishes automatically (`.github/workflows/deploy.yml`). Watch progress in the **Actions** tab.
+4. Your site is live at `https://<username>.github.io/<repo-name>/`.
+
+`vite.config.js` uses a relative `base`, so no path changes are needed. For a custom domain, add it under Settings > Pages.
+
 ## 2. Customising for a new wedding (checklist)
 
 | What to change | Where |

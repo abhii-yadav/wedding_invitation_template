@@ -1,0 +1,23 @@
+{
+    "ganeshMantra": "॥ श्री गणेशाय नमः ॥",
+    "ganeshBlessing": "॥ श्री गजानन प्रसन्न ॥",
+    "leftDecoration": {
+        "main": "॥ शुभमस्तु सर्वदा ॥",
+        "sub": "सदैव मंगलमय हो"
+    },
+    "rightDecoration": {
+        "main": "॥ सौभाग्यं भवतु ॥",
+        "sub": "सुख और समृद्धि बनी रहे"
+    },
+    "subtitle": "शुभ विवाह समारोह",
+    "groomName": "आरव",
+    "brideName": "अनन्या",
+    "weddingDate": "शनिवार, २० फरवरी २०२७",
+    "weddingTime": "सुबह ११:३० बजे",
+    "bottomShloka": {
+        "line1": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ ।",
+        "line2": "निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥"
+    },
+    "ganeshImageAlt": "श्री गणेश",
+    "kuldevataBlessing": "॥ श्री कुलदेवता प्रसन्न ॥"
+}

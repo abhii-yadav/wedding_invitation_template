@@ -1,0 +1,22 @@
+{
+    "headerTop": "Coordination & Contact",
+    "title": "Organizers & Residence",
+    "organizers": {
+        "title": "Organizers / Contact Persons",
+        "name1": "Rahul Sharma",
+        "location1": "Mumbai",
+        "phone1": "+919999900001",
+        "name2": "Priya Sharma",
+        "location2": "Mumbai",
+        "phone2": "+919999900002",
+        "name3": "Sneha Deshmukh",
+        "location3": "Mumbai",
+        "phone3": "+919999900003",
+        "name4": "Amit Deshmukh",
+        "location4": "Mumbai",
+        "phone4": "+919999900004"
+    },
+    "note": "For any queries or assistance, please contact the numbers above.",
+    "downloadButton": "Download Invitation Card",
+    "footer": "May there be auspiciousness"
+}

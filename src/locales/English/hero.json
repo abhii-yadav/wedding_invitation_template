@@ -1,0 +1,23 @@
+{
+    "ganeshMantra": "॥ श्री गणेशाय नमः ॥",
+    "ganeshBlessing": "॥ श्री गजानन प्रसन्न ॥",
+    "leftDecoration": {
+        "main": "॥ शुभमस्तु सर्वदा ॥",
+        "sub": "May everything always be auspicious."
+    },
+    "rightDecoration": {
+        "main": "॥ सौभाग्यं भवतु ॥",
+        "sub": "May there always be happiness and prosperity."
+    },
+    "subtitle": "Wedding Celebration",
+    "groomName": "Aarav",
+    "brideName": "Ananya",
+    "weddingDate": "Saturday, 20 February 2027",
+    "weddingTime": "11:30 AM",
+    "bottomShloka": {
+        "line1": "Vakratunda Mahakaya Suryakoti Samaprabha.",
+        "line2": "Nirvighnam Kuru Me Deva Sarva Karyeshu Sarvada."
+    },
+    "ganeshImageAlt": "Lord Ganesha",
+    "kuldevataBlessing": "॥ Shree Kuldevata Prasanna ॥"
+}

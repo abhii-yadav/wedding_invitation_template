@@ -1,0 +1,31 @@
+{
+    "sectionTitle": "|| A Warm Invitation ||",
+    "sectionSubtitle": "With love, respect, and joy, we cordially invite you and your family to grace this auspicious occasion in our family and bless the bride and groom.",
+    "groomFamily": {
+        "title": "Groom's Side",
+        "subtitle": "Introducing the Groom",
+        "name": "Ch. Aarav",
+        "parentsTitle": "Beloved Son of:",
+        "parents": "Mr. Rajesh Sharma\nMrs. Meena Rajesh Sharma",
+        "address": "Sharma Family.\nAt/Post Sampletown, Taluka Demopur, District Sampleshire.\nWe warmly request you and your family to be present at this joyous celebration and grace the occasion with your presence.",
+        "footer": "Blessings and Auspicious Wishes"
+    },
+    "wedding": {
+        "mantra": "|| Salutations to Lord Ganesha ||",
+        "title": "Their Auspicious Wedding",
+        "muhurtTitle": "Auspicious Wedding Muhurat",
+        "date": "20 February 2027",
+        "time": "11:30 AM",
+        "quote": "A sacred union of two souls, a beautiful moment that binds two families together in an everlasting bond of love and affection."
+    },
+    "brideFamily": {
+        "title": "Bride's Side",
+        "subtitle": "Introducing the Bride",
+        "name": "Ch. Sau. Ka. Ananya",
+        "parentsTitle": "Beloved Daughter of:",
+        "parents": "Mr. Suresh Deshmukh\nMrs. Kavita Suresh Deshmukh",
+        "address": "Deshmukh Family.\nDemo Lane, At/Post Exampleward, Taluka Testpur, District Sampleshire.\nWe cordially request you and your family to grace this auspicious occasion and bless the bride and groom.",
+        "footer": "A Heartfelt Welcome and Reception"
+    },
+    "addressLabel": "Native Place / Address"
+}
